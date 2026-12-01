@@ -1,0 +1,5 @@
+#ifndef _STUB_LINUX_AUDIT_H
+#define _STUB_LINUX_AUDIT_H
+#define AUDIT_ARCH_X86_64  0xc000003eU
+#define AUDIT_ARCH_AARCH64 0xc00000b7U
+#endif
